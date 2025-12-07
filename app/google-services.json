@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "283180406748",
+    "project_id": "pruebadiego-6bac3",
+    "storage_bucket": "pruebadiego-6bac3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:283180406748:android:2191bff518117b77306119",
+        "android_client_info": {
+          "package_name": "com.example.prueba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDd4IJY_LJISLKlQbK0RsdjaG6D0eTbYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

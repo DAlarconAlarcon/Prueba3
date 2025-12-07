@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="#F2F4F7"
+    tools:context=".AgregarActivity">
+
+    <TextView
+        android:id="@+id/editar_titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Editar Estudiante #999"
+        android:textAlignment="center"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:paddingBottom="16dp"
+        android:paddingTop="8dp"/>
+
+    <EditText
+        android:id="@+id/input_nombre"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Nombre Estudiante"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:elevation="4dp"
+        android:textColor="#000"
+        android:textSize="16sp"
+        android:layout_marginTop="10dp"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/input_apellidos"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Apellido Estudiante"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:elevation="4dp"
+        android:textColor="#000"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/input_edad"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:hint="Edad Estudiante"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:elevation="4dp"
+        android:textColor="#000"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/boton_editar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Editar"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="22dp"
+        android:padding="14dp"
+        android:backgroundTint="#4CAF50" />
+
+</LinearLayout>
